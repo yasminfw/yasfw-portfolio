@@ -71,7 +71,7 @@ function Header({ active }: { active?: "sobre" | "contato" }) {
   return (
     <header className="site-header">
       <Link className="header-mark" to="/">
-        <img src={`${A}4ec2e.png`} alt="Página inicial" />
+        <img src={`${A}4ec2e.webp`} alt="Página inicial" />
       </Link>
       <nav aria-label="Navegação principal">
         <Link to="/branding">Projetos</Link>
@@ -126,7 +126,7 @@ function Footer() {
           <img src={`${A}6b0a0.svg`} alt="" />
         </a>
         <a href="https://www.behance.net/yasminfw" target="_blank" aria-label="Behance">
-          <img src={`${A}05abe.png`} alt="" />
+          <img src={`${A}05abe.webp`} alt="" />
         </a>
       </div>
     </footer>
@@ -160,7 +160,7 @@ const recent = [
   {
     title: "Monster Nebula",
     text: "Um projeto de design que investiga identidade visual e sistema gráfico, combinando elementos orgânicos e uma paleta expressiva para garantir coesão e reconhecimento da marca.",
-    image: "3b8dc.png",
+    image: "3b8dc.webp",
     color: "#f1e6ef",
     to: "/visual" as Route,
     crop: "monster",
@@ -168,7 +168,7 @@ const recent = [
   {
     title: "Revista Historiano",
     text: "Projeto acadêmico concebido a partir de princípios de design editorial, com foco em organização da informação, fluidez de leitura e coerência visual.",
-    image: "0f0b2.png",
+    image: "0f0b2.webp",
     color: "#fbf8e6",
     to: "/editorial" as Route,
     crop: "",
@@ -176,7 +176,7 @@ const recent = [
   {
     title: "Lunari - Marca fictícia",
     text: "Projeto de identidade visual desenvolvido para uma marca de cosméticos, focada no minimalismo, consistência visual e construção de uma estética sofisticada e funcional.",
-    image: "4f0e1.png",
+    image: "4f0e1.webp",
     color: "#dbe6ea",
     to: "/branding" as Route,
     crop: "",
@@ -185,21 +185,21 @@ const recent = [
 
 const homeGallery = [
   [
-    ["93bb3.png", 613],
-    ["e5c22.png", 434],
-    ["fff8c.png", 115],
-    ["58eea.png", 176],
-    ["3cb55.png", 335],
-    ["e2181.png", 261],
-    ["bc68e.png", 374],
+    ["93bb3.webp", 613],
+    ["e5c22.webp", 434],
+    ["fff8c.webp", 115],
+    ["58eea.webp", 176],
+    ["3cb55.webp", 335],
+    ["e2181.webp", 261],
+    ["bc68e.webp", 374],
   ],
   [
-    ["61987.png", 553],
-    ["ffac0.png", 295],
-    ["514ee.png", 342],
-    ["254d7.png", 317],
-    ["154f1.png", 378],
-    ["1eca0.png", 253],
+    ["61987.webp", 553],
+    ["ffac0.webp", 295],
+    ["514ee.webp", 342],
+    ["254d7.webp", 317],
+    ["154f1.webp", 378],
+    ["1eca0.webp", 253],
   ],
 ] as const;
 
@@ -242,7 +242,7 @@ function Home() {
       <main>
         <section className="home-hero">
           <img className="hero-blob" src={`${A}959f3.svg`} alt="" />
-          <img className="hero-logo" src={`${A}cd4bc.png`} alt="Yasmin Ferreira" />
+          <img className="hero-logo" src={`${A}cd4bc.webp`} alt="Yasmin Ferreira" />
         </section>
         <section className="home-collage" aria-label="Seleção de projetos">
           <MarqueeRow images={homeGallery[0]} />
@@ -293,9 +293,9 @@ const branding: GallerySection[] = [
       "A escolha do nome “Lunari” remete ao ciclo da lua, símbolo de constância, renovação e sutileza - valores que orientam tanto a linguagem visual quanto o desenvolvimento dos produtos. O slogan “Beleza que se move com sutileza” resume a proposta da marca.",
     ],
     columns: [
-      ["dac1f.png", "ac958.png", "3fe7d.png"],
-      ["385d9.png", "f205d.png"],
-      ["254d7.png", "58928.png"],
+      ["dac1f.webp", "ac958.webp", "3fe7d.webp"],
+      ["385d9.webp", "f205d.webp"],
+      ["254d7.webp", "58928.webp"],
     ],
   },
   {
@@ -305,9 +305,9 @@ const branding: GallerySection[] = [
       "A construção do logotipo acompanha esse conceito por meio de traços sutis e orgânicos. A paleta cromática prioriza tonalidades de azul e cores suaves, associadas ao relaxamento, ao acolhimento e à liberdade de expressão.",
     ],
     columns: [
-      ["44bb4.png", "622c8.png", "0ca1d.png"],
-      ["1e1be.png", "d3e33.png", "25473.png"],
-      ["1eca0.png", "712dc.png"],
+      ["44bb4.webp", "622c8.webp", "0ca1d.webp"],
+      ["1e1be.webp", "d3e33.webp", "25473.webp"],
+      ["1eca0.webp", "712dc.webp"],
     ],
   },
   {
@@ -317,9 +317,9 @@ const branding: GallerySection[] = [
       "Desenvolvida integralmente do zero durante uma cadeira na graduação, a marca funcionou como um espaço de experimentação. O projeto contribuiu significativamente para meu aprendizado sobre construção de identidade visual, coerência estética e aplicabilidade.",
     ],
     columns: [
-      ["59ad4.png", "656f4.png"],
-      ["154f1.png", "a82ec.png"],
-      ["2992b.png", "4e8f9.png"],
+      ["59ad4.webp", "656f4.webp"],
+      ["154f1.webp", "a82ec.webp"],
+      ["2992b.webp", "4e8f9.webp"],
     ],
   },
 ];
@@ -365,9 +365,9 @@ const visualLead: GallerySection = {
     "Na etapa de execução, utilizei o Adobe Illustrator para desenvolver a estampa da lata e o Adobe Photoshop para criar os pôsteres. O objetivo principal foi a integração total com o branding da Monster, estudando a linguagem visual, os efeitos de luz e a tipografia da marca.",
   ],
   columns: [
-    ["3b8dc.png", "61987.png"],
-    ["97628.png", "51a04.png", "a0e65.png"],
-    ["9641a.png", "4c44b.png"],
+    ["3b8dc.webp", "61987.webp"],
+    ["97628.webp", "51a04.webp", "a0e65.webp"],
+    ["9641a.webp", "4c44b.webp"],
   ],
 };
 
@@ -375,24 +375,24 @@ const visualRows = [
   {
     title: "Reciflora",
     text: "Desenvolvido como um projeto acadêmico com o objetivo de criar um rapport inspirado na identidade de Recife e Pernambuco, o Reciflora é uma celebração da biodiversidade local.",
-    image: "58eea.png",
+    image: "58eea.webp",
   },
   {
     title: "Cartaz Promocional: My Little Pony (Redesign)",
     text: "Este projeto acadêmico teve como objetivo criar um cartaz promocional para a série My Little Pony, focado no arco 'O Império de Cristal'. Desenvolvido inteiramente no Adobe Photoshop.",
-    image: "24554.png",
+    image: "24554.webp",
     href: "https://drive.google.com/file/d/1g3A8MeyB3_fIlFotXQ7_8FTZsgKs2x00/view?usp=sharing",
   },
   {
     title: "A Chita na história e teoria do design",
     text: "Este infográfico foi desenvolvido para narrar visualmente a trajetória histórica e cultural do tecido Chita, uma manifestação clara do design no dia a dia brasileiro.",
-    image: "05e09.png",
+    image: "05e09.webp",
     href: "https://drive.google.com/file/d/1ovT3Dwn3xOONXtoj2KySOKDdMvkpUePf/view?usp=sharing",
   },
   {
     title: "Cartaz modelo 3D: Guarda sol",
     text: "Desenvolvido na disciplina de Representação Tridimensional, este projeto teve como objetivo a modelagem técnica de um produto utilizando a plataforma Onshape.",
-    image: "c03ad.png",
+    image: "c03ad.webp",
     href: "https://drive.google.com/file/d/1ZK6K3sqqgZJjxA-X4bWxREHDUs3IZel_/view?usp=sharing",
   },
 ];
@@ -430,21 +430,21 @@ const uxSections: GallerySection[] = [
       "A Mentora foi desenvolvida como uma plataforma educacional fictícia pensada para tornar o aprendizado mais acessível, fluido e menos intimidante para pessoas com diferentes idades e níveis de familiaridade com tecnologia.",
       "A identidade da Mentora foi construída para reforçar essa proposta de acolhimento e continuidade, utilizando elementos gráficos baseados em curvas, que simbolizam caminho, progresso e aprendizado no próprio ritmo do usuário.",
     ],
-    columns: [["ff1aa.png", "8fd76.png", "514ee.png", "17a9f.png", "ca0cb.png"], ["892c0.png"]],
+    columns: [["ff1aa.webp", "8fd76.webp", "514ee.webp", "17a9f.webp", "ca0cb.webp"], ["892c0.webp"]],
   },
   {
     title: "Acervo Relicário",
     paragraphs: [
       "O Relicário Sebo é um ecossistema digital idealizado para preencher uma lacuna crítica no mercado literário brasileiro: o acesso democratizado e segmentado à literatura de nicho para o público jovem.",
     ],
-    columns: [["7a0eb.png", "93bb3.png", "b1eaf.png"], ["67123.png"]],
+    columns: [["7a0eb.webp", "93bb3.webp", "b1eaf.webp"], ["67123.webp"]],
   },
   {
     title: "CondCESAR",
     paragraphs: [
       "O Condesar foi desenvolvido como um trabalho acadêmico com o objetivo de projetar um protótipo de aplicativo para gestão de um condomínio, centralizando funcionalidades essenciais do dia a dia dos moradores.",
     ],
-    columns: [["6e660.png"], ["fff8c.png"], ["692f3.png"]],
+    columns: [["6e660.webp"], ["fff8c.webp"], ["692f3.webp"]],
   },
 ];
 
@@ -497,12 +497,12 @@ function Editorial() {
         </div>
         <div className="editorial-gallery">
           <div className="editorial-column">
-            {["683c4.png", "3cb55.png"].map((image) => (
+            {["683c4.webp", "3cb55.webp"].map((image) => (
               <img key={image} src={`${A}${image}`} alt="" />
             ))}
           </div>
           <div className="editorial-column">
-            {["dc143.png", "e3e87.png", "a11e4.png"].map((image) => (
+            {["dc143.webp", "e3e87.webp", "a11e4.webp"].map((image) => (
               <img key={image} src={`${A}${image}`} alt="" />
             ))}
           </div>
@@ -517,14 +517,14 @@ function Photography() {
     <ProjectShell active="fotografia">
       <div className="photo-grid">
         {[
-          "4f41d.png",
-          "32db6.png",
-          "424d7.png",
-          "73d7d.png",
-          "d27e7.png",
-          "ba246.png",
-          "8ca8c.png",
-          "f3b91.png",
+          "4f41d.webp",
+          "32db6.webp",
+          "424d7.webp",
+          "73d7d.webp",
+          "d27e7.webp",
+          "ba246.webp",
+          "8ca8c.webp",
+          "f3b91.webp",
         ].map((image) => (
           <img key={image} src={`${A}${image}`} alt="" />
         ))}
@@ -534,15 +534,15 @@ function Photography() {
 }
 
 const personalPhotos = [
-  { image: "661ea.png", width: 365, height: 243, crop: "" },
-  { image: "b7aee.png", width: 365, height: 243, crop: "" },
-  { image: "0fc81.png", width: 160, height: 243, crop: "" },
-  { image: "1362e.png", width: 206, height: 243, crop: "photo-crop-1362e" },
-  { image: "9d367.png", width: 349, height: 243, crop: "photo-crop-9d367" },
-  { image: "d03df.png", width: 219, height: 251, crop: "" },
-  { image: "03181.png", width: 182, height: 251, crop: "photo-crop-03181" },
-  { image: "38b81.png", width: 133, height: 251, crop: "" },
-  { image: "e5ab6.png", width: 183, height: 251, crop: "" },
+  { image: "661ea.webp", width: 365, height: 243, crop: "" },
+  { image: "b7aee.webp", width: 365, height: 243, crop: "" },
+  { image: "0fc81.webp", width: 160, height: 243, crop: "" },
+  { image: "1362e.webp", width: 206, height: 243, crop: "photo-crop-1362e" },
+  { image: "9d367.webp", width: 349, height: 243, crop: "photo-crop-9d367" },
+  { image: "d03df.webp", width: 219, height: 251, crop: "" },
+  { image: "03181.webp", width: 182, height: 251, crop: "photo-crop-03181" },
+  { image: "38b81.webp", width: 133, height: 251, crop: "" },
+  { image: "e5ab6.webp", width: 183, height: 251, crop: "" },
 ] as const;
 
 function PersonalPhotoCarousel() {
@@ -572,7 +572,7 @@ function About() {
         <section className="about-body">
           <PersonalPhotoCarousel />
           <div className="about-copy">
-            <img className="rotating-flower" src={`${A}ec14e.png`} alt="" />
+            <img className="rotating-flower" src={`${A}ec14e.webp`} alt="" />
             <p>
               <strong>Olá! Eu me chamo Yasmin</strong>,<br />
               tenho 20 anos e sou estudante de Design na CESAR School. Desenvolvo projetos autorais
