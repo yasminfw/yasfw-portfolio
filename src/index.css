@@ -1,29 +1,35 @@
 @import "tailwindcss";
 
+/*
+ * Fontes hospedadas localmente (public/fonts/), versões oficiais open-source:
+ * - Inter 4.001 (rsms/inter, SIL OFL 1.1)
+ * - Cormorant Upright 3.302 (Google Fonts / CatharsisFonts, SIL OFL 1.1)
+ * Subconjunto: Latin, Latin-1, Latin Extended-A, pontuação geral e setas (→).
+ */
 @font-face {
-  font-family: "Cormorant Upright:Bold";
-  src: url("https://static.figma.com/font/CormorantUpright-Bold_1") format("woff2");
+  font-family: "Cormorant Upright";
+  src: url("/fonts/CormorantUpright-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
 }
 
 @font-face {
-  font-family: "Inter:Medium";
-  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-family: "Inter";
+  src: url("/fonts/Inter-Medium.woff2") format("woff2");
   font-style: normal;
   font-weight: 500;
 }
 
 @font-face {
-  font-family: "Inter:Semi Bold";
-  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-family: "Inter";
+  src: url("/fonts/Inter-SemiBold.woff2") format("woff2");
   font-style: normal;
   font-weight: 600;
 }
 
 @font-face {
-  font-family: "Inter:Bold";
-  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-family: "Inter";
+  src: url("/fonts/Inter-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
 }
@@ -46,7 +52,7 @@
   body {
     margin: 0;
     color: #000;
-    font-family: "Inter:Medium", Arial, sans-serif;
+    font-family: "Inter", Arial, sans-serif;
     font-weight: 500;
   }
 
@@ -141,7 +147,7 @@
 }
 
 .site-header .active {
-  font-family: "Inter:Bold";
+  font-family: "Inter", Arial, sans-serif;
   font-weight: 700;
 }
 
@@ -209,7 +215,7 @@
 .page-title h1,
 .recent h2 {
   position: relative;
-  font-family: "Cormorant Upright:Bold";
+  font-family: "Cormorant Upright", Georgia, serif;
   font-weight: 700;
   font-size: 96px;
   line-height: 1.45;
@@ -433,7 +439,7 @@
 }
 
 .card-body h3 {
-  font-family: "Inter:Semi Bold";
+  font-family: "Inter", Arial, sans-serif;
   font-weight: 600;
   font-size: 24px;
   line-height: 1.45;
@@ -512,7 +518,7 @@
 .section-copy h2,
 .feature-row h2,
 .editorial h2 {
-  font-family: "Inter:Bold";
+  font-family: "Inter", Arial, sans-serif;
   font-weight: 700;
   font-size: 48px;
   line-height: 1.2;
@@ -598,7 +604,7 @@
   display: flex;
   justify-content: center;
   padding-top: 120px;
-  font-family: "Inter:Bold";
+  font-family: "Inter", Arial, sans-serif;
   font-weight: 700;
   font-size: 48px;
 }
@@ -777,7 +783,7 @@
 }
 
 .about-copy strong {
-  font-family: "Cormorant Upright:Bold";
+  font-family: "Cormorant Upright", Georgia, serif;
   font-size: 48px;
   font-weight: 700;
 }
