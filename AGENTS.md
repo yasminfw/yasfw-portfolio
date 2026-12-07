@@ -1,6 +1,6 @@
 # yasfw-portfolio
 
-Portfólio de Yasmin Ferreira. Site estático em React + Vite + Tailwind CSS, publicado no Cloudflare Pages.
+Portfólio de Yasmin Figueirêdo Waechter. Site estático em React + Vite + Tailwind CSS, publicado no Cloudflare Pages.
 Originalmente gerado no Figma Make; as dependências do Figma foram removidas e o projeto roda de forma independente.
 
 ## Regras de fidelidade visual
@@ -36,6 +36,7 @@ O layout reproduz o design original do Figma. Ao fazer qualquer alteração:
 - `public/fonts/`: Inter 4.001 (500, 600, 700) e Cormorant Upright 3.302 (700) em WOFF2, subconjunto
   Latin + Latin Extended-A + pontuação + setas. Licenças OFL na mesma pasta.
 - `public/_headers`: cabeçalhos HTTP do Cloudflare Pages.
+- `public/favicon.png`: favicon da identidade visual (PNG 33×33, fundo transparente), referenciado no `index.html`.
 - `public/robots.txt`: `Disallow: /` enquanto o site estiver em desenvolvimento.
 - `scripts/check-assets.mjs`: falha o build se uma referência de arquivo não existir em `public/` ou se houver ponteiro do Git LFS.
 - `design-originais/`: **não é publicado**. PNGs anteriores à conversão para WebP (`png-anteriores/`) e
@@ -62,7 +63,6 @@ Famílias tipográficas: `"Inter"` (corpo 500, subtítulos 600, títulos 700) e 
 
 ## Pendências conhecidas
 
-- Favicon: aguardando o arquivo. Adicionar em `public/` e o `<link rel="icon">` no `index.html` (há um comentário no lugar).
 - Indexação: desativada (`noindex` no `index.html` e `robots.txt`). Liberar só no lançamento.
 - O botão "Veja mais sobre o processo" (Editorial) está sem link porque o destino no Figma era inválido.
 

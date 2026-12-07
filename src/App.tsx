@@ -242,7 +242,7 @@ function Home() {
       <main>
         <section className="home-hero">
           <img className="hero-blob" src={`${A}959f3.svg`} alt="" />
-          <img className="hero-logo" src={`${A}cd4bc.webp`} alt="Yasmin Ferreira" />
+          <img className="hero-logo" src={`${A}cd4bc.webp`} alt="Yasmin Figueirêdo Waechter" />
         </section>
         <section className="home-collage" aria-label="Seleção de projetos">
           <MarqueeRow images={homeGallery[0]} />
